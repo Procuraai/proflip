@@ -1,0 +1,76 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+env/
+venv/
+.venv/
+pip-log.txt
+
+# ---- Node / React Native ----
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+expo-debug.log
+.expo/
+.expo-shared/
+.DS_Store
+package-lock.json
+
+# ---- Environment & Config ----
+.env
+*.env
+config/firebase-key.json
+config/*.json
+config/*.yml
+config/*.yaml
+/secrets/
+.credentials/
+apikeys.json
+
+# ---- Logs ----
+*.log
+*.out
+*.tmp
+nohup.out
+
+# ---- IDE / System files ----
+.vscode/
+.idea/
+*.iml
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# ---- Generated files ----
+*.apk
+*.aab
+*.ipa
+*.tar
+*.zip
+*.gz
+*.tgz
+*.rar
+
+# ---- Cache / Tests ----
+.cache/
+coverage/
+pytest_cache/
+__tests__/
+*.coverage
+
+# ---- Expo / Build Artifacts ----
+web-build/
+android/
+ios/
+*.xcuserstate
+*.xcworkspace
+Pods/
+podfile.lock
+*.keystore
+*.jks
