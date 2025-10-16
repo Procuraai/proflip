@@ -1,5 +1,5 @@
 # proflip
-AI-powered UK resell profit finder
+**AI-powered UK resell profit finder**
 
 ---
 
@@ -46,3 +46,86 @@ It automatically compares live retail prices to historical resale values, calcul
 6. Dashboard updates instantly across all user devices.
 
 ---
+
+## ⚙️ Folder Structure
+
+/proflip /frontend          -> Expo (React Native) app /backend           -> Flask + Scraper + API /branding          -> Logos, splash, and assets /config            -> .env, API keys (never commit) /docs              -> Documentation and planning NEXT-STEPS.md      -> Full step-by-step setup
+
+---
+
+## 🛠️ Setup Instructions
+
+### 1️⃣ Clone Repository
+```bash
+git clone https://github.com/<your-username>/proflip.git
+cd proflip
+
+2️⃣ Create Folders
+
+mkdir frontend backend branding config docs
+
+3️⃣ Add .gitignore
+
+Create .gitignore in the root and paste the file from our setup guide.
+
+4️⃣ Initialize Frontend
+
+cd frontend
+npx create-expo-app proflip
+cd proflip
+npm start
+
+Scan the QR code in the Expo Go app to test instantly.
+
+5️⃣ Initialize Backend
+
+cd ../../backend
+python3 -m venv venv
+source venv/bin/activate
+pip install flask firebase-admin beautifulsoup4 playwright
+pip freeze > requirements.txt
+touch app.py
+
+6️⃣ Deploy to Render
+
+Connect your GitHub repo to https://render.com
+
+Deploy /backend as a web service
+
+Build command: pip install -r requirements.txt
+
+Start command: python app.py
+
+
+
+---
+
+💰 Monetisation Model
+
+£29.99/month subscription (Stripe)
+
+7-day free trial
+
+Referral system (1 referral = 1 free month)
+
+Affiliate link commissions from partnered retailers
+
+---
+
+⚠️ Disclaimer
+
+> ProFlip does not guarantee profits. All product data is sourced from publicly available listings and historical resale values.
+Users should verify item conditions, returns policies, and availability before purchase. proflip does not provide financial advice only information that is sourced publicy all purchases and investments are made at your own risk and proflip are not liable for any losses. 
+
+---
+
+👤 Founder
+
+ProFlip was designed by ZOVAD LTD to automate and scale the UK flipping/reseller ecosystem — empowering users to discover high-margin opportunities in real time through data-driven insights and AI-assisted analysis.
+
+
+---
+
+🏁 Version 1.0.0 — MVP Build
+
+© 2025 ProFlip. All rights reserved
